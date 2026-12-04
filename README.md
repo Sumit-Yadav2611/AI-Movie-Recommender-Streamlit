@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <strong>Live Demo:</strong> <a href="ai-movie-recommender-sumit.streamlit.app">ai-movie-recommender-sumit.streamlit.app</a>
+  <strong>Live Demo:</strong> <a href="https://ai-movie-recommender-sumit.streamlit.app/">https://ai-movie-recommender-sumit.streamlit.app/</a>
 </p>
 
 ---
