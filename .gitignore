@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# API keys and secrets
+.streamlit/secrets.toml
+secrets.toml
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local editor settings
+.vscode/
+
+# Temporary tests
+test_gemini.py
+test_tmdb.py
+
+.streamlit/secrets.toml
+tmdb_5000_credits.csv
+tmdb_5000_movies.csv
